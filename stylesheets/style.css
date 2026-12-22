@@ -3,9 +3,9 @@
                 Programmer: Aaron "A.J." Cassell. (@BrotatoBoi)
                         Program Name: Portfolio Website.
 Description: My portfolio website that showcases all of my projects I made.
-                    File: ./stylesheets/style.css
+                       File: stylesheets/style.css
                              Date: 2026/11/13
-                           Version: 2026.11.13
+                           Version: 2026.12.22
 
 ===============================================================================
 
@@ -17,6 +17,7 @@ Description: My portfolio website that showcases all of my projects I made.
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 */
+
 
 body {
     background: black;
@@ -137,7 +138,6 @@ main#about {
     color: purple
 }
 
-/* Projects: vertical header + scrollable genre container */
 main#projects {
     display: flex;
     flex-direction: column;
