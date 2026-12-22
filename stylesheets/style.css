@@ -1,0 +1,214 @@
+/*
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                Programmer: Aaron "A.J." Cassell. (@BrotatoBoi)
+                        Program Name: Portfolio Website.
+Description: My portfolio website that showcases all of my projects I made.
+                    File: ./stylesheets/style.css
+                             Date: 2026/11/13
+                           Version: 2026.11.13
+
+===============================================================================
+
+                        Copyright (C) 2026 BrotatoBoi
+        This program is free software: you can redistribute it and/or modify
+        it under the terms of the GNU General Public License as published
+        by: The Free Software Foundation, either the version 3 of the
+        License, or any later version.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+*/
+
+body {
+    background: black;
+    color: lime;
+    min-height: 100vh;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 50vw;
+    gap: 2vw;
+    margin: -1vh auto 0;
+}
+
+nav button {
+    align-self: center;
+    width: 15vw;
+    height: 6vh;
+    background: lime;
+    border-radius: 3vw;
+}
+
+#main-content {
+    border: 3px solid red;
+}
+
+main {
+    display: block;
+    border: 3px solid lime;
+    min-height: 68vh;
+    width: 75vw;
+    margin: 3vh auto;
+    padding: 4vh 3vw;
+    box-sizing: border-box;
+}
+
+main#home {
+    display: flex;
+    gap: 3vw;
+    width: 65vw;
+}
+
+.welcome {
+    flex: 2;
+    color: red;
+    margin-top: 8vh;
+}
+
+.welcome p {
+    margin: 0 0 1.25rem;
+}
+
+.welcome a {
+    color: inherit;
+}
+
+#side-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    border: 3px solid hotpink;
+    width: 20vw;
+    max-height: 55vh;
+    margin-top: 4vh;
+    padding: 1.5rem;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.inner-info {
+    border: 2px solid red;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+.inner-info h2 {
+    margin: 0 0 0.75rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 2px solid purple;
+    width: fit-content;
+}
+
+main#about {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 65vw;
+    align-items: center;
+}
+
+#about h2,
+#about p,
+#about .social-links {
+    margin: 0;
+}
+
+#about .about-text {
+    color: red;
+    max-width: 60ch;
+}
+
+#about .social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding-left: 1.25rem;
+    margin-top: 3vh;
+}
+
+#about .social-links a {
+    color: magenta;
+}
+
+#about .social-link a:visited {
+    color: purple
+}
+
+/* Projects: vertical header + scrollable genre container */
+main#projects {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 65vw;
+}
+
+#projects h2 {
+    margin: 0;
+}
+
+#projects-scroll {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    max-height: 50vh;
+    padding-right: 1rem;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.category-group {
+    border: 2px solid hotpink;
+    padding: 1.25rem;
+    box-sizing: border-box;
+}
+
+.category-group h3 {
+    margin: 0 0 1rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 2px solid purple;
+    width: fit-content;
+}
+
+.update-card {
+    border: 2px solid red;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+.update-card h4 {
+    margin: 0 0 0.5rem;
+}
+
+.update-desc {
+    color: red;
+    margin: 0 0 0.75rem;
+}
+
+.update-meta {
+    margin: 0 0 0.75rem;
+    font-size: 0.9rem;
+    color: hotpink;
+}
+
+.update-card a {
+    color: magenta;
+}
+
+.update-card a:visited {
+    color: purple;
+}
+
+footer {
+    min-height: 5vh;
+    width: 15vw;
+    margin: -1vh auto 0;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
